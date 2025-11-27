@@ -1,0 +1,3 @@
+0000000000000000000000000000000000000000 780af177c3d61bc5351970e0645cb895d34b3e06 vindictaBit <vgarciav@unsa.edu.pe> 1764005050 -0500	clone: from https://github.com/inando4/Backend_rag.git
+780af177c3d61bc5351970e0645cb895d34b3e06 0f9d37cef1cd46ed8e195d088893626795e8832a vindictaBit <vgarciav@unsa.edu.pe> 1764096677 -0500	pull origin main: Fast-forward
+0f9d37cef1cd46ed8e195d088893626795e8832a 101f34bc65e97a8add338539d5bbacdeab0d3c1e vindictaBit <vgarciav@unsa.edu.pe> 1764221611 -0500	commit: feat(backend-rag): improve rag synonyms and logging
